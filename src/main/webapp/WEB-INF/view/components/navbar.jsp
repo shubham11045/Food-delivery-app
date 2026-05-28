@@ -12,13 +12,13 @@
 String userType=(String)session.getAttribute("user-login");
 Admin admin = null;
 User user = null ;
-if(userType != null && userType.equals("admin")){
-	 admin = (Admin) session.getAttribute("active-user");
-}
+    if(userType != null && userType.equals("admin")){
+        admin = (Admin) session.getAttribute("active-admin");
+    }
 
-else if(userType != null && userType.equals("user")){
-	 user= (User)session.getAttribute("active-user");
-}
+    else if(userType != null && userType.equals("user")){
+        user = (User) session.getAttribute("active-user");
+    }
 
 ApplicationContext context =  WebApplicationContextUtils.getWebApplicationContext(getServletContext());
 CategoryDao categoryDao = context.getBean(CategoryDao.class);
