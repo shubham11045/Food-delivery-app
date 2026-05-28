@@ -43,7 +43,6 @@ This project allows users to browse food items, add products to cart, place orde
 
 # 🗄️ Database
 
-This project was originally based on MySQL and later migrated to PostgreSQL.
 
 Database Used:
 
